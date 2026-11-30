@@ -14,10 +14,10 @@ services:
     container_name: mysql
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: artyom
+      MYSQL_ROOT_PASSWORD: "artyom"
       MYSQL_DATABASE: forum
       MYSQL_USER: artyom
-      MYSQL_PASSWORD: 068466986
+      MYSQL_PASSWORD: "NewPassword123!"
     volumes:
       - db_data:/var/lib/mysql
     ports:

@@ -1,2 +1,3 @@
 <?php
-echo "Welcome!";
+    require_once "./components/header.php"
+?>
